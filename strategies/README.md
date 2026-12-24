@@ -56,7 +56,7 @@ The 16 are [E01](easy/E01-two-tranche-quotes-for-sweeping-demand.md), [E02](easy
 
 ### Why the other 44 have no result
 
-**They are untested, not beaten.** Each sends orders only in a special situation that the test market did not contain.
+**They are untested, not beaten.** They are not traded regularly: each sends orders only in a special situation, and the test market did not contain any of them.
 
 - **42 strategies** stop at their first check. Each needs its own market module, such as a scheduled client (E03), a report of a recent sweep (E18), a funding cutoff (M08), a fee-tier deadline (M12) or a matched spot and perpetual pair (H06). They also place no orders on [Common](catalogue.md#comparison-on-common), which has none of these modules.
 - **M02** needs forced liquidations. The test market had none.
