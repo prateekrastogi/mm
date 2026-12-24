@@ -64,6 +64,24 @@ The 16 are [E01](easy/E01-two-tranche-quotes-for-sweeping-demand.md), [E02](easy
 
 Some of these situations do occur on real exchanges, funding cutoffs and sweeps among them. Those strategies need their inputs measured before anything can be said about them.
 
+### Arbitrage between two perpetual exchanges
+
+The same question was asked of Hyperliquid, Aster and Lighter against each other, on up to 25 coins and with Lighter's free tier. **It is possible but not worthwhile at this size.** Both versions fall far short of the simulated arbitrage against on-chain pools.
+
+**Trading the price gap lost money or found nothing to trade.** Both sides cross the spread at each exchange's real delay, for up to $2,500 a coin. Opening and closing costs far more than the gap usually moves. The last column takes the best eight coins from one half of a six-hour evening, scores them on the other half and scales the result to a day.
+
+| Pair | Typical gap movement | Cost to open and close | Result per day |
+|---|---:|---:|---:|
+| Hyperliquid and Lighter | 0.023% | 0.15% | −$18 ± $29 |
+| Hyperliquid and Aster | 0.024% | 0.26% | −$12 ± $12 |
+| Aster and Lighter | 0.021% | 0.23% | $0, no coin qualified |
+
+Waiting for a gap of 0.30% still lost money on every pair when all coins were traded.
+
+**Collecting the funding difference earned about $5 a day.** The position is short on the exchange with the higher funding and long the same amount on the other, with $20,000 on each side, or about 2x leverage on $20,000. Rules were chosen on one half of 18 days and scored on the other. The result was up on 14 of the 18 days and the worst day lost $9. If every order rested and filled, which will not happen in practice, it would have made about $10 a day. The typical difference is about 0.015% a day, so a typical coin needs 11 to 20 days to repay its costs.
+
+The price test covers one evening, and a violent market could look different. The funding test uses rates from 1 to 23 December and ignores changes in the price gap while a position is open. A sharp move can also liquidate one side while the other is in profit. Exchanges that price from an outside feed, such as GMX, were not tested.
+
 ### Limits
 
 - **The arbitrage curve is too smooth to expect in practice.** Of 184 regular arbitrage traders followed on-chain over the same 22 days, 48% made money after estimated network fees and the median earned about $0 a day.
